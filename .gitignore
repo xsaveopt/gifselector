@@ -1,0 +1,10 @@
+.env
+*.7z
+*.zst
+**/.DS_Store
+backend/data/**
+backend/node_modules/
+backend/uploads/
+frontend/dist/
+frontend/node_modules/
+node_modules/
