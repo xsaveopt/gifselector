@@ -34,7 +34,7 @@ RUN set -xe \
         curl \
         ffmpeg \
         imagemagick \
-    && curl -fsSL -o /usr/local/bin/gallery-dl 'https://github.com/mikf/gallery-dl/releases/download/v1.31.10/gallery-dl.bin' \
+    && curl -fsSL -o /usr/local/bin/gallery-dl 'https://codeberg.org/mikf/gallery-dl/releases/download/v1.32.22/gallery-dl.bin' \
     && chmod +x /usr/local/bin/gallery-dl \
     && chmod +x ./entrypoint.sh \
     && mkdir -p /data/uploads \
